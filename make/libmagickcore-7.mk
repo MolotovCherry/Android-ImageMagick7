@@ -113,6 +113,7 @@ LOCAL_SRC_FILES += \
     $(IMAGE_MAGICK)/coders/jxl.c \
     $(IMAGE_MAGICK)/coders/kernel.c \
     $(IMAGE_MAGICK)/coders/label.c \
+    $(IMAGE_MAGICK)/coders/lottie.c \
     $(IMAGE_MAGICK)/coders/mac.c \
     $(IMAGE_MAGICK)/coders/magick.c \
     $(IMAGE_MAGICK)/coders/map.c \
